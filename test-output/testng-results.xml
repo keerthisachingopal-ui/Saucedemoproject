@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-18T00:09:00 IST" name="Suite" finished-at="2025-12-18T00:09:23 IST" duration-ms="23156">
+    <groups>
+    </groups>
+    <test started-at="2025-12-18T00:09:00 IST" name="Test" finished-at="2025-12-18T00:09:23 IST" duration-ms="23156">
+      <class name="testpkg.SuceCartTest">
+        <test-method is-config="true" signature="bfrmthd()[pri:0, instance:testpkg.SuceCartTest@45c7e403]" started-at="2025-12-18T00:09:12 IST" name="bfrmthd" finished-at="2025-12-18T00:09:12 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmthd -->
+        <test-method signature="carttest()[pri:0, instance:testpkg.SuceCartTest@45c7e403]" started-at="2025-12-18T00:09:12 IST" name="carttest" finished-at="2025-12-18T00:09:13 IST" depends-on-methods="testpkg.SauceHometest.verifyhomepagefunctions" duration-ms="371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- carttest -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.SuceCartTest@45c7e403]" started-at="2025-12-18T00:09:13 IST" name="browserclose" finished-at="2025-12-18T00:09:13 IST" duration-ms="2" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=carttest status=SUCCESS method=SuceCartTest.carttest()[pri:0, instance:testpkg.SuceCartTest@45c7e403] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- testpkg.SuceCartTest -->
+      <class name="testpkg.SauceCheckoutTest">
+        <test-method is-config="true" signature="bfrmthd()[pri:0, instance:testpkg.SauceCheckoutTest@2925bf5b]" started-at="2025-12-18T00:09:13 IST" name="bfrmthd" finished-at="2025-12-18T00:09:13 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmthd -->
+        <test-method signature="checkoutprocess()[pri:0, instance:testpkg.SauceCheckoutTest@2925bf5b]" started-at="2025-12-18T00:09:13 IST" name="checkoutprocess" finished-at="2025-12-18T00:09:21 IST" depends-on-methods="testpkg.SuceCartTest.carttest" duration-ms="8420" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- checkoutprocess -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.SauceCheckoutTest@2925bf5b]" started-at="2025-12-18T00:09:21 IST" name="browserclose" finished-at="2025-12-18T00:09:21 IST" duration-ms="1" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=checkoutprocess status=SUCCESS method=SauceCheckoutTest.checkoutprocess()[pri:0, instance:testpkg.SauceCheckoutTest@2925bf5b] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- testpkg.SauceCheckoutTest -->
+      <class name="testpkg.Saucetest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:testpkg.Saucetest@2aceadd4]" started-at="2025-12-18T00:09:00 IST" name="setUp" finished-at="2025-12-18T00:09:08 IST" duration-ms="7833" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="bfrmthd()[pri:0, instance:testpkg.Saucetest@2aceadd4]" started-at="2025-12-18T00:09:08 IST" name="bfrmthd" finished-at="2025-12-18T00:09:08 IST" duration-ms="272" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmthd -->
+        <test-method signature="loginpage()[pri:0, instance:testpkg.Saucetest@2aceadd4]" started-at="2025-12-18T00:09:08 IST" name="loginpage" finished-at="2025-12-18T00:09:10 IST" duration-ms="2447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginpage -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.Saucetest@2aceadd4]" started-at="2025-12-18T00:09:10 IST" name="browserclose" finished-at="2025-12-18T00:09:10 IST" duration-ms="38" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=loginpage status=SUCCESS method=Saucetest.loginpage()[pri:0, instance:testpkg.Saucetest@2aceadd4] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testpkg.Saucetest@2aceadd4]" started-at="2025-12-18T00:09:21 IST" name="teardown" finished-at="2025-12-18T00:09:23 IST" duration-ms="1737" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- testpkg.Saucetest -->
+      <class name="testpkg.SauceHometest">
+        <test-method is-config="true" signature="bfrmthd()[pri:0, instance:testpkg.SauceHometest@b3ca52e]" started-at="2025-12-18T00:09:10 IST" name="bfrmthd" finished-at="2025-12-18T00:09:10 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bfrmthd -->
+        <test-method signature="verifyhomepagefunctions()[pri:0, instance:testpkg.SauceHometest@b3ca52e]" started-at="2025-12-18T00:09:10 IST" name="verifyhomepagefunctions" finished-at="2025-12-18T00:09:12 IST" depends-on-methods="testpkg.Saucetest.loginpage" duration-ms="1687" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyhomepagefunctions -->
+        <test-method is-config="true" signature="browserclose(org.testng.ITestResult)[pri:0, instance:testpkg.SauceHometest@b3ca52e]" started-at="2025-12-18T00:09:12 IST" name="browserclose" finished-at="2025-12-18T00:09:12 IST" duration-ms="3" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyhomepagefunctions status=SUCCESS method=SauceHometest.verifyhomepagefunctions()[pri:0, instance:testpkg.SauceHometest@b3ca52e] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserclose -->
+      </class> <!-- testpkg.SauceHometest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
